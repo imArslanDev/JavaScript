@@ -1,3 +1,6 @@
-console.log(`Value of X is: ${x}`)
+console.log("Start of a Script 2");
 
-var x = 10
+setTimeout(() => {
+  console.log("This is form the Task Queue (setTimeOut)");
+}, 0);
+console.log("End of Script 2");
