@@ -43,3 +43,4 @@ console.log(person1.fName)
 
 let myName = "HM Arslan"
 console.log(myName);
+console.log(myName.__proto__) // It Points to String Class
